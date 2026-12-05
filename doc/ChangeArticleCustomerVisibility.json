@@ -1,12 +1,8 @@
 {
     "name": "ChangeArticleCustomerVisibility",
-    "version": "6.0.6",
+    "version": "7.0.2",
     "framework": [
-        "6.0.x",
-        "6.1.x",
-        "6.2.x",
-        "6.3.x",
-        "6.4.x"
+        "7.0.x"
     ],
     "vendor": {
         "name":  "Perl-Services.de",
@@ -17,6 +13,10 @@
         "en": "Change visibility of articles for customers.",
         "de": "Sichtbarkeit für Kunden von Artikeln ändern."
     },
+    "code" : [
+        { "type" : "Install" },
+        { "type" : "Upgrade" }
+    ],
     "exclude_files" : [
         "doc/ChangeArticleCustomerVisibility.json"
     ]
